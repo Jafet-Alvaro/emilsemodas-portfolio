@@ -137,18 +137,6 @@ npm run dev  # Inicia con nodemon (hot reload)
 
 ---
 
-## 📋 Tareas Pendientes
-
-- [ ] Agregar página `shop.html` completa con filtros dinámicos
-- [ ] Crear página `productDetail.html` individual
-- [ ] Agregar página `productCart.html` con resumen
-- [ ] Crear página `talles.html` con tabla de medidas
-- [ ] Implementar páginas de usuario (login, registro, perfil)
-- [ ] Agregar imágenes reales de productos
-- [ ] Configurar dominio y hosting
-
----
-
 ## 📄 Licencia
 
 © 2026 Emilse Modas. Todos los derechos reservados.
