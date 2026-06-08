@@ -1,0 +1,9 @@
+{
+  "name": "emilsemodas",
+  "version": "1.0.0",
+  "description": "Tienda online Emilse Modas - Sitio estático con backend PHP",
+  "private": true,
+  "keywords": ["moda", "tienda", "ecommerce", "plus size"],
+  "author": "Emilse Modas",
+  "license": "ISC"
+}
