@@ -151,7 +151,7 @@ npm run dev  # Inicia con nodemon (hot reload)
 
 ## 📄 Licencia
 
-© 2025 Emilse Modas. Todos los derechos reservados.
+© 2026 Emilse Modas. Todos los derechos reservados.
 
 ---
 
